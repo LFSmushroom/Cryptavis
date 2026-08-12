@@ -1,5 +1,9 @@
 <p align="center">
-  <img src="assets/logo.svg" alt="Cryptavis Logo" width="180" />
+  <img src="assets/banner.png" alt="Cryptavis Banner" width="100%" />
+</p>
+
+<p align="center">
+  <img src="assets/logo.png" alt="Cryptavis Logo" width="180" />
 </p>
 
 <h1 align="center">Cryptavis</h1>
@@ -9,7 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/yourname/Cryptavis/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="License" /></a>
+  <a href="https://github.com/yourname/Cryptavis/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-Apache%202.0-blue.svg" alt="License" /></a>
   <a href="#"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs Welcome" /></a>
   <a href="#"><img src="https://img.shields.io/badge/status-active-success.svg" alt="Status" /></a>
 </p>
@@ -149,7 +153,7 @@ cd Cryptavis
 
 ## 许可证
 
-本项目采用 [MIT License](LICENSE)。各子目录中的论文、课件版权归原作者所有。
+本项目采用 [Apache License 2.0](LICENSE)。各子目录中的论文、课件版权归原作者所有。
 
 ---
 
